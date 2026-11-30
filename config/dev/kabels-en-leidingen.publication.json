@@ -60,6 +60,15 @@
     "dummy": "2026-11-19 12:58"
   },
   {
+    "urlref": "/doc/vocabularium/nutsvoorzieningen/erkendestandaard/pieter",
+    "repository": "https://github.com/belgif/ICEGthema-imkl",
+    "languages": ["nl"],
+    "name": "nutsvoorzieningen",
+    "branchtag": "feature/toolchain-compatibility",
+    "filename": "config/nutsvoorzieningen-voc.json",
+    "dummy": "2026-11-30 15:23"
+  },
+  {
     "urlref": "/ns/nutsvoorzieningen",
     "seealso": "/doc/vocabularium/nutsvoorzieningen/kandidaatstandaard/2023-12-19",
     "type": "voc",
