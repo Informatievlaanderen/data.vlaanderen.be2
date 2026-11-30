@@ -62,11 +62,11 @@
   {
     "urlref": "/doc/vocabularium/nutsvoorzieningen/erkendestandaard/pieter",
     "repository": "https://github.com/belgif/ICEGthema-imkl",
-    "languages": ["nl"],
+    "languages": ["nl", "en"],
     "name": "nutsvoorzieningen",
     "branchtag": "feature/toolchain-compatibility",
     "filename": "config/nutsvoorzieningen-voc.json",
-    "dummy": "2026-11-30 16:13"
+    "dummy": "2026-11-30 16:42"
   },
   {
     "urlref": "/ns/nutsvoorzieningen",
