@@ -1,0 +1,11 @@
+[
+  {
+    "urlref": "/doc/applicatieprofiel/consent/erkendestandaard/pieter",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-consent",
+    "languages": ["en"],
+    "name": "consent",
+    "branchtag": "feature/toolchain-compatibility",
+    "filename": "config/consent-ap.json",
+    "dummy": "2026-12-01 13:39"
+  }
+]
