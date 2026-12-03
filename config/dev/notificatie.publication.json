@@ -1,5 +1,14 @@
 [
   {
+    "urlref": "/doc/vocabularium/notificatie/pieter",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-notificatie",
+    "languages": ["nl"],
+    "name": "notificatie",
+    "branchtag": "feature/toolchain-compatibility",
+    "filename": "config/notificatie-voc.json",
+    "dummy": "2026-12-03 09:02"
+  },
+  {
     "urlref": "/doc/applicatieprofiel/notificatie-basis/",
     "seealso": "/doc/applicatieprofiel/notificatie-basis/standaard/2019-02-07",
     "type": "ap",
