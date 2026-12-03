@@ -6,7 +6,7 @@
     "name": "consent",
     "branchtag": "feature/toolchain-compatibility",
     "filename": "config/consent-ap.json",
-    "dummy": "2026-12-02 14:16"
+    "dummy": "2026-12-03 14:30"
   },
   {
     "urlref": "/doc/vocabularium/consent/erkendestandaard/pieter",
@@ -15,6 +15,6 @@
     "name": "consent",
     "branchtag": "feature/toolchain-compatibility",
     "filename": "config/consent-voc.json",
-    "dummy": "2026-12-03 08:24"
+    "dummy": "2026-12-03 14:30"
   }
 ]
