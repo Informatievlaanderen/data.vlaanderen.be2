@@ -182,6 +182,14 @@
     "dummy": "2026-12-09 15:10:00"
   },
   {
+    "urlref": "/doc/applicatieprofiel/generieke-terugmeldfaciliteit/pieter",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-melding",
+    "branchtag": "feature/toolchain-compatibility",
+    "name": "generieke-terugmeldfaciliteit",
+    "filename": "config/generieke-terugmeldfaciliteit-ap.json",
+    "dummy": "2026-12-09 16:12:00"
+  },
+  {
     "urlref": "/doc/vocabularium/melding/ontwerpstandaard/toolchain4",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-melding",
     "branchtag": "master",
