@@ -190,6 +190,14 @@
     "dummy": "2026-12-09 16:58:00"
   },
   {
+    "urlref": "/doc/applicatieprofiel/issue-tracking-voor-burgers-en-organisaties/pieter",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-melding",
+    "branchtag": "feature/toolchain-compatibility",
+    "name": "issue-tracking-voor-burgers-en-organisaties",
+    "filename": "config/issue-tracking-voor-burgers-en-organisaties-ap.json",
+    "dummy": "2026-12-10 09:21:00"
+  },
+  {
     "urlref": "/doc/vocabularium/melding/ontwerpstandaard/toolchain4",
     "repository": "https://github.com/Informatievlaanderen/OSLOthema-melding",
     "branchtag": "master",
