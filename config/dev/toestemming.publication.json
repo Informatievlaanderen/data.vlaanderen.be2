@@ -36,5 +36,13 @@
       "prev": "/doc/vocabularium/toestemming/standaard/2019-02-07"
     },
     "dummy": "2025-08-20 22:25:51"
+  },
+  {
+    "urlref": "/doc/vocabularium/toestemming/pieter",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-contactvoorkeuren",
+    "branchtag": "feature/toolchain-compatibility",
+    "name": "toestemming",
+    "filename": "config/toestemming-voc.json",
+    "dummy": "2026-12-10 14:59:00"
   }
 ]
