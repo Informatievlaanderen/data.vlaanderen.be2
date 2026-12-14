@@ -17,5 +17,21 @@
     "seealso": "/doc/implementatiemodel/cultureel-erfgoed-basisregistratie/ontwerpstandaard/2025-01-20",
     "type": "ap",
     "dummy": "031"
+  },
+  {
+    "urlref": "/doc/implementatiemodel/cultureel-erfgoed-basisregistratie/ontwerpstandaard/feedback-knows",
+    "repository": "https://github.com/Informatievlaanderen/OSLOthema-cultureelErfgoed",
+    "branchtag": "feature/basisregistratie-feedback-knows",
+    "name": "cultureel-erfgoed-basisregistratie",
+    "filename": "config/cultureel-erfgoed-impl.json",
+    "type": "ap",
+    "navigation": {},
+    "contextgenerator": {
+      "parameters": "--addDomainPrefix true"
+    },
+    "shaclgenerator": {
+      "parameters": ""
+    },
+    "dummy": "2026-12-14 001"
   }
 ]
