@@ -30,8 +30,8 @@
       "parameters": "--addDomainPrefix true"
     },
     "shaclgenerator": {
-      "parameters": ""
+      "parameters": "--constraint nodeKind --excludeClasses Eenheid Grootheid Valuta DateTime Edtf GeografischeNaam LangString String URI"
     },
-    "dummy": "2026-12-15 001"
+    "dummy": "2026-12-16 001"
   }
 ]
