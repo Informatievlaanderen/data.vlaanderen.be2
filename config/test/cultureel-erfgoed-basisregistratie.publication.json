@@ -32,6 +32,6 @@
     "shaclgenerator": {
       "parameters": "--constraint nodeKind --excludeClasses Eenheid Grootheid Valuta DateTime Edtf GeografischeNaam LangString String URI"
     },
-    "dummy": "2026-12-16 001"
+    "dummy": "2026-12-18 001"
   }
 ]
